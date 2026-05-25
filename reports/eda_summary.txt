@@ -1,0 +1,5 @@
+1. TV advertising has strong positive correlation with Sales.
+2. Radio also contributes significantly.
+3. Newspaper has weak correlation.
+4. Few outliers present in Newspaper column.
+5. Dataset has no missing values.
